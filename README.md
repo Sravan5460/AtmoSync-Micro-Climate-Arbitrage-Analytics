@@ -45,6 +45,7 @@ dbt staging and analytics models
 Snowflake analytics tables or views
         ↓
 Apache Superset dashboard
+The linked project repository describes Python, Apache Kafka, Snowflake, dbt, Apache Superset, SQL, Docker, Git, and GitHub as its core tools.
 
 
 
