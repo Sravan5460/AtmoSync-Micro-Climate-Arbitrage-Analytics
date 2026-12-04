@@ -25,7 +25,26 @@ Try running the following commands:
 - Calculate explainable spoilage risk and potential arbitrage measures.
 - Present container-level risk and opportunity information in a dashboard.
 - Test data quality and document assumptions.
+## Intended users
 
+The primary users are supply-chain, cold-chain, and logistics analysts who need to monitor perishable shipments and prioritize containers for review.
+
+## End-to-end architecture
+
+~~~text
+Python IoT Simulator
+        ↓ JSON telemetry
+Apache Kafka: sensor-data topic
+        ↓
+Python Kafka consumer / ingestion
+        ↓
+Snowflake: ATMOSYNC_DB.RAW.SENSOR_DATA
+        ↓
+dbt staging and analytics models
+        ↓
+Snowflake analytics tables or views
+        ↓
+Apache Superset dashboard
 
 
 
