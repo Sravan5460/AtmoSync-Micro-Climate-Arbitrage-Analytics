@@ -23,6 +23,13 @@ Try running the following commands:
 - Spoilage-risk estimates use documented, commodity-appropriate assumptions.
 - Market comparisons include relevant logistics costs and estimated remaining quality.
 - Dashboard alerts are traceable to the underlying readings and model assumptions.
+  ## Success Criteria
+
+- Telemetry can be ingested and associated with the correct container and shipment.
+- Data-quality issues are visible and handled consistently.
+- Spoilage-risk estimates use documented, commodity-appropriate assumptions.
+- Market comparisons include relevant logistics costs and estimated remaining quality.
+- Dashboard alerts are traceable to the underlying readings and model assumptions.
 
 
 
