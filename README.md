@@ -16,6 +16,13 @@ Try running the following commands:
 - Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
 - Find [dbt events](https://events.getdbt.com) near you
 - Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices.
+  ## Success Criteria
+
+- Telemetry can be ingested and associated with the correct container and shipment.
+- Data-quality issues are visible and handled consistently.
+- Spoilage-risk estimates use documented, commodity-appropriate assumptions.
+- Market comparisons include relevant logistics costs and estimated remaining quality.
+- Dashboard alerts are traceable to the underlying readings and model assumptions.
 
 
 
