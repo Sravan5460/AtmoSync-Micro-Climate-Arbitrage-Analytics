@@ -39,6 +39,12 @@ Planned Architecture
 | Snowflake | Store raw sensor events and historical commodity pricing data. |
 | dbt | Clean and model telemetry, estimate spoilage degradation, and calculate preliminary arbitrage margins. |
 | Apache Superset | Present container health, spoilage risk, and potential market opportunities in dashboards.
+### Data Flow
+
+```text
+Mock IoT sensors → Kafka → Snowflake raw data → dbt models → Superset dashboards
+                                                     ↑
+                                      Commodity pricing and shipment data
 
 
 
