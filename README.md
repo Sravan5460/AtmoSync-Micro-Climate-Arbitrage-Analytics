@@ -30,6 +30,15 @@ Try running the following commands:
 - Spoilage-risk estimates use documented, commodity-appropriate assumptions.
 - Market comparisons include relevant logistics costs and estimated remaining quality.
 - Dashboard alerts are traceable to the underlying readings and model assumptions.
+Planned Architecture
+
+| Component | Planned role |
+| --- | --- |
+| Python IoT simulator | Generate mock container readings for temperature, humidity, and vibration. |
+| Apache Kafka | Ingest and stream telemetry events. |
+| Snowflake | Store raw sensor events and historical commodity pricing data. |
+| dbt | Clean and model telemetry, estimate spoilage degradation, and calculate preliminary arbitrage margins. |
+| Apache Superset | Present container health, spoilage risk, and potential market opportunities in dashboards.
 
 
 
