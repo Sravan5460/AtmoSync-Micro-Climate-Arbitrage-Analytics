@@ -39,7 +39,9 @@ Planned Architecture
 Mock IoT sensors → Kafka → Snowflake raw data → dbt models → Superset dashboards
                                                      ↑
                                       Commodity pricing and shipment data
+6. Transform data with dbt
 
+Use dbt to cast types, standardize names and units, remove or flag records missing essential identifiers, and prepare consistent records for analysis.
 
 
 
