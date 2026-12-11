@@ -39,17 +39,7 @@ Planned Architecture
 Mock IoT sensors → Kafka → Snowflake raw data → dbt models → Superset dashboards
                                                      ↑
                                       Commodity pricing and shipment data
-2. Generate sensor telemetry
 
-Create a Python simulator that periodically emits one record per container. Include:
-
-- Container ID
-- Event timestamp
-- Temperature
-- Humidity
-- Vibration
-- Container status
-- Validation status
 
 
 
