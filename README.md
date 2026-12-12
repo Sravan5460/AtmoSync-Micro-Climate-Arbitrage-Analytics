@@ -35,8 +35,7 @@ Planned Architecture
 | Apache Superset | Present container health, spoilage risk, and potential market opportunities in dashboards.
 ### Data Flow
 
-```text
-Mock IoT sensors → Kafka 
+
 
 
 
